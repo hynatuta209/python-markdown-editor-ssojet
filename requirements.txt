@@ -1,0 +1,6 @@
+tkinterweb
+markdown2
+requests
+pyjwt
+cryptography
+urllib3
